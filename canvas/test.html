@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Canvas Example</title>
+</head>
+<body>
+
+    <h2>My First HTML Canvas</h2>
+
+    <canvas id="myCanvas" width="400" height="200"
+            style="border: 2px solid black;">
+        Your browser does not support Canvas.
+    </canvas>
+
+    <script>
+        // Get the canvas element
+        const canvas = document.getElementById("myCanvas");
+
+        // Get the 2D drawing context
+        const ctx = canvas.getContext("2d");
+
+        // Draw a colored rectangle
+        ctx.fillStyle = "lightblue";
+        ctx.fillRect(50, 40, 300, 120);
+
+        // Draw text inside the rectangle
+        ctx.font = "25px Arial";
+        ctx.fillStyle = "darkblue";
+        ctx.textAlign = "center";
+        ctx.fillText("Hello, HTML Canvas!", 200, 110);
+    </script>
+
+</body>
+</html>
